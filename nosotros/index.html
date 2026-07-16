@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros — Vapers LN</title>
+<meta name="description" content="Conoce Vapers LN: catálogo local de vapeo, venta y entrega en mano, sin envíos.">
+<link rel="icon" type="image/jpeg" href="../img/logo_2.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div id="age-gate" class="age-gate">
+  <div class="age-gate__card">
+    <img src="../img/logo_2.jpeg" alt="Vapers LN" class="age-gate__logo-img">
+    <h1>¿Eres mayor de 18 años?</h1>
+    <p>Este sitio muestra productos de vapeo destinados exclusivamente a personas adultas. Debes confirmar tu edad para continuar.</p>
+    <div class="age-gate__actions">
+      <button id="age-yes" class="btn btn--primary">Sí, soy mayor de 18</button>
+      <button id="age-no" class="btn btn--ghost">No</button>
+    </div>
+  </div>
+</div>
+<div id="age-blocked" class="age-gate age-gate--blocked hidden">
+  <div class="age-gate__card">
+    <img src="../img/logo_2.jpeg" alt="Vapers LN" class="age-gate__logo-img">
+    <h1>Acceso restringido</h1>
+    <p>Lo sentimos, este contenido es exclusivamente para mayores de 18 años.</p>
+  </div>
+</div>
+
+<div id="site" class="hidden">
+
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo"><img src="../img/logo_2.jpeg" alt="Vapers LN" class="logo-img"></a>
+    <nav class="nav" id="nav">
+      <a href="../index.html" data-nav="inicio">Inicio</a>
+      <a href="../catalogo/index.html" data-nav="catalogo">Catálogo</a>
+      <a href="../nosotros/index.html" data-nav="nosotros">Nosotros</a>
+      <a href="../contacto/index.html" data-nav="contacto">Contacto</a>
+    </nav>
+    <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="btn btn--primary btn--sm nav__cta">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2.3.27 3 .55.8.3 1.4.7 2 1.3.6.6 1 1.2 1.3 2 .28.7.5 1.8.5 3 .1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.06 1.2-.27 2.3-.55 3-.3.8-.7 1.4-1.3 2-.6.6-1.2 1-2 1.3-.7.28-1.8.5-3 .55-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.06-2.3-.27-3-.55-.8-.3-1.4-.7-2-1.3-.6-.6-1-1.2-1.3-2-.28-.7-.5-1.8-.55-3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.06-1.2.27-2.3.55-3 .3-.8.7-1.4 1.3-2 .6-.6 1.2-1 2-1.3.7-.28 1.8-.5 3-.55C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.76.07-1 .04-1.6.2-1.96.34-.5.19-.85.42-1.22.79-.37.37-.6.72-.79 1.22-.14.36-.3.96-.34 1.96C3 9.4 3 9.77 3 12s0 3.52.07 4.76c.04 1 .2 1.6.34 1.96.19.5.42.85.79 1.22.37.37.72.6 1.22.79.36.14.96.3 1.96.34C8.48 21 8.85 21 12 21s3.52 0 4.76-.07c1-.04 1.6-.2 1.96-.34.5-.19.85-.42 1.22-.79.37-.37.6-.72.79-1.22.14-.36.3-.96.34-1.96.07-1.24.07-1.61.07-4.76s0-3.52-.07-4.76c-.04-1-.2-1.6-.34-1.96-.19-.5-.42-.85-.79-1.22-.37-.37-.72-.6-1.22-.79-.36-.14-.96-.3-1.96-.34C15.52 4 15.15 4 12 4zm0 3.6a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8zm0 1.8a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2zm4.6-2a1.03 1.03 0 1 1 0 2.06 1.03 1.03 0 0 1 0-2.06z"/></svg>
+      Instagram
+    </a>
+    <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow">Nosotros</p>
+    <h1>Quiénes somos</h1>
+  </div>
+</section>
+
+<section class="about about--page">
+  <div class="container about__inner">
+    <div class="about__text">
+      <h2>Sobre Vapers LN</h2>
+      <p>Somos un catálogo local de dispositivos de vapeo y líquidos. No tenemos tienda online con pagos ni envíos: mostramos lo que tenemos disponible y cerramos cada venta en persona, en mano, tras confirmar por Instagram.</p>
+      <ul class="about__list">
+        <li>✔️ Venta exclusiva a mayores de 18 años</li>
+        <li>✔️ Entrega y pago en mano, sin envíos</li>
+        <li>✔️ Disponibilidad sujeta a stock — consulta antes de venir</li>
+        <li>✔️ Productos originales de marcas reconocidas</li>
+      </ul>
+    </div>
+    <div class="about__card">
+      <h3>¿Cómo comprar?</h3>
+      <ol>
+        <li>Elige tu producto en el <a href="../catalogo/index.html">catálogo</a>.</li>
+        <li>Pulsa "Consultar" y escríbenos por Instagram.</li>
+        <li>Confirmamos stock, precio y punto de entrega.</li>
+        <li>Pagas y recibes tu producto en mano.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="container contact__inner">
+    <h2>¿Tienes dudas?</h2>
+    <p>Escríbenos por Instagram, te respondemos lo antes posible.</p>
+    <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+      Contactar por Instagram
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <img src="../img/logo_1.jpeg" alt="Vapers LN" class="footer__logo-img">
+    <p class="footer__legal">Venta exclusiva a mayores de 18 años. Producto sin envíos, entrega y pago en mano. Vapers LN no se hace responsable del uso indebido de sus productos.</p>
+    <div class="footer__links">
+      <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="footer__ig">@vapersln</a>
+      <a href="../condiciones/index.html">Condiciones de uso</a>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Vapers LN. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+</div><!-- /#site -->
+
+<script src="../js/main.js"></script>
+</body>
+</html>

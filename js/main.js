@@ -1,4 +1,41 @@
-// ---------- Age gate (compartido en todas las páginas) ----------
+// =========================================================
+// VAPERS LN — JS compartido en todas las páginas
+// =========================================================
+
+// ---------- Animación de aparición al hacer scroll ----------
+// Declarado antes del age gate porque unlockSite() puede ejecutarse
+// inmediatamente al cargar si la edad ya se confirmó en esta sesión.
+let revealStarted = false;
+function initReveal() {
+  if (revealStarted) return;
+  revealStarted = true;
+  let pending = Array.from(document.querySelectorAll('.reveal'));
+  if (!pending.length) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    pending.forEach(el => el.classList.add('is-visible'));
+    return;
+  }
+  function check() {
+    const vh = window.innerHeight;
+    pending = pending.filter(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < vh - 30 && r.bottom > 0) {
+        el.classList.add('is-visible');
+        return false;
+      }
+      return true;
+    });
+    if (!pending.length) {
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('resize', check);
+    }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  window.addEventListener('resize', check, { passive: true });
+  check();
+}
+
+// ---------- Age gate ----------
 const ageGate = document.getElementById('age-gate');
 const ageBlocked = document.getElementById('age-blocked');
 const site = document.getElementById('site');
@@ -7,6 +44,7 @@ function unlockSite() {
   if (ageGate) ageGate.classList.add('hidden');
   if (site) site.classList.remove('hidden');
   document.body.style.overflow = '';
+  initReveal();
 }
 
 if (sessionStorage.getItem('vln_age_ok') === '1') {
@@ -34,8 +72,17 @@ if (ageNo) {
 const navToggle = document.getElementById('nav-toggle');
 const nav = document.getElementById('nav');
 if (navToggle && nav) {
-  navToggle.addEventListener('click', () => nav.classList.toggle('is-open'));
-  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('is-open')));
+  navToggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    navToggle.classList.toggle('is-open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('is-open');
+    navToggle.classList.remove('is-open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
 }
 
 // ---------- Resaltar página activa en el nav ----------
@@ -58,19 +105,26 @@ document.querySelectorAll('[data-nav]').forEach(a => {
 document.querySelectorAll('.accordion__item').forEach(item => {
   const q = item.querySelector('.accordion__q');
   const a = item.querySelector('.accordion__a');
+  q.setAttribute('aria-expanded', 'false');
   q.addEventListener('click', () => {
     const isOpen = item.classList.contains('is-open');
     document.querySelectorAll('.accordion__item').forEach(i => {
       i.classList.remove('is-open');
       i.querySelector('.accordion__a').style.maxHeight = null;
+      i.querySelector('.accordion__q').setAttribute('aria-expanded', 'false');
     });
     if (!isOpen) {
       item.classList.add('is-open');
       a.style.maxHeight = a.scrollHeight + 'px';
+      q.setAttribute('aria-expanded', 'true');
     }
   });
 });
 
 // ---------- Año footer ----------
+document.querySelectorAll('[data-year]').forEach(el => {
+  el.textContent = new Date().getFullYear();
+});
+// Compatibilidad con el id antiguo
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();

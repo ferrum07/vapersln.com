@@ -4,23 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contacto — Vapers LN</title>
-<meta name="description" content="Contacta con Vapers LN por Instagram para consultar disponibilidad y acordar la entrega en mano.">
+<meta name="description" content="Contacta con Vapers LN por Instagram para consultar disponibilidad, resolver dudas y acordar la entrega en mano. Preguntas frecuentes incluidas.">
+<meta property="og:title" content="Contacto — Vapers LN">
+<meta property="og:description" content="Escríbenos por Instagram para consultar disponibilidad y acordar la entrega en mano.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../img/logo_2.jpeg">
+<meta name="theme-color" content="#07080d">
 <link rel="icon" type="image/jpeg" href="../img/logo_2.jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
+<!-- Age gate -->
 <div id="age-gate" class="age-gate">
   <div class="age-gate__card">
     <img src="../img/logo_2.jpeg" alt="Vapers LN" class="age-gate__logo-img">
     <h1>¿Eres mayor de 18 años?</h1>
-    <p>Este sitio muestra productos de vapeo destinados exclusivamente a personas adultas. Debes confirmar tu edad para continuar.</p>
+    <p>Este sitio muestra productos de vapeo destinados exclusivamente a personas adultas. Confirma tu edad para continuar.</p>
     <div class="age-gate__actions">
       <button id="age-yes" class="btn btn--primary">Sí, soy mayor de 18</button>
       <button id="age-no" class="btn btn--ghost">No</button>
     </div>
+    <p class="age-gate__note">Vapear puede perjudicar tu salud. Los líquidos con nicotina generan dependencia.</p>
   </div>
 </div>
 <div id="age-blocked" class="age-gate age-gate--blocked hidden">
@@ -35,18 +43,21 @@
 
 <header class="header" id="top">
   <div class="container header__inner">
-    <a href="../index.html" class="logo"><img src="../img/logo_2.jpeg" alt="Vapers LN" class="logo-img"></a>
-    <nav class="nav" id="nav">
+    <a href="../index.html" class="logo" aria-label="Vapers LN, inicio">
+      <img src="../img/logo_2.jpeg" alt="" class="logo-img">
+      <span>Vapers<em>LN</em></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegación principal">
       <a href="../index.html" data-nav="inicio">Inicio</a>
       <a href="../catalogo/index.html" data-nav="catalogo">Catálogo</a>
       <a href="../nosotros/index.html" data-nav="nosotros">Nosotros</a>
       <a href="../contacto/index.html" data-nav="contacto">Contacto</a>
     </nav>
     <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="btn btn--primary btn--sm nav__cta">
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2.3.27 3 .55.8.3 1.4.7 2 1.3.6.6 1 1.2 1.3 2 .28.7.5 1.8.5 3 .1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.06 1.2-.27 2.3-.55 3-.3.8-.7 1.4-1.3 2-.6.6-1.2 1-2 1.3-.7.28-1.8.5-3 .55-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.06-2.3-.27-3-.55-.8-.3-1.4-.7-2-1.3-.6-.6-1-1.2-1.3-2-.28-.7-.5-1.8-.55-3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.06-1.2.27-2.3.55-3 .3-.8.7-1.4 1.3-2 .6-.6 1.2-1 2-1.3.7-.28 1.8-.5 3-.55C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.76.07-1 .04-1.6.2-1.96.34-.5.19-.85.42-1.22.79-.37.37-.6.72-.79 1.22-.14.36-.3.96-.34 1.96C3 9.4 3 9.77 3 12s0 3.52.07 4.76c.04 1 .2 1.6.34 1.96.19.5.42.85.79 1.22.37.37.72.6 1.22.79.36.14.96.3 1.96.34C8.48 21 8.85 21 12 21s3.52 0 4.76-.07c1-.04 1.6-.2 1.96-.34.5-.19.85-.42 1.22-.79.37-.37.6-.72.79-1.22.14-.36.3-.96.34-1.96.07-1.24.07-1.61.07-4.76s0-3.52-.07-4.76c-.04-1-.2-1.6-.34-1.96-.19-.5-.42-.85-.79-1.22-.37-.37-.72-.6-1.22-.79-.36-.14-.96-.3-1.96-.34C15.52 4 15.15 4 12 4zm0 3.6a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8zm0 1.8a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2zm4.6-2a1.03 1.03 0 1 1 0 2.06 1.03 1.03 0 0 1 0-2.06z"/></svg>
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2.3.27 3 .55.8.3 1.4.7 2 1.3.6.6 1 1.2 1.3 2 .28.7.5 1.8.5 3 .1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.06 1.2-.27 2.3-.55 3-.3.8-.7 1.4-1.3 2-.6.6-1.2 1-2 1.3-.7.28-1.8.5-3 .55-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.06-2.3-.27-3-.55-.8-.3-1.4-.7-2-1.3-.6-.6-1-1.2-1.3-2-.28-.7-.5-1.8-.55-3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.06-1.2.27-2.3.55-3 .3-.8.7-1.4 1.3-2 .6-.6 1.2-1 2-1.3.7-.28 1.8-.5 3-.55C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.76.07-1 .04-1.6.2-1.96.34-.5.19-.85.42-1.22.79-.37.37-.6.72-.79 1.22-.14.36-.3.96-.34 1.96C3 9.4 3 9.77 3 12s0 3.52.07 4.76c.04 1 .2 1.6.34 1.96.19.5.42.85.79 1.22.37.37.72.6 1.22.79.36.14.96.3 1.96.34C8.48 21 8.85 21 12 21s3.52 0 4.76-.07c1-.04 1.6-.2 1.96-.34.5-.19.85-.42 1.22-.79.37-.37.6-.72.79-1.22.14-.36.3-.96.34-1.96.07-1.24.07-1.61.07-4.76s0-3.52-.07-4.76c-.04-1-.2-1.6-.34-1.96-.19-.5-.42-.85-.79-1.22-.37-.37-.72-.6-1.22-.79-.36-.14-.96-.3-1.96-.34C15.52 4 15.15 4 12 4zm0 3.6a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8zm0 1.8a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2zm4.6-2a1.03 1.03 0 1 1 0 2.06 1.03 1.03 0 0 1 0-2.06z"/></svg>
       Instagram
     </a>
-    <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú">
+    <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -56,54 +67,116 @@
   <div class="container">
     <p class="eyebrow">Contacto</p>
     <h1>Hablemos por Instagram</h1>
-    <p class="page-header__sub">Toda la venta se cierra en mano. Escríbenos y te ayudamos a elegir, confirmar stock y quedar para la entrega.</p>
+    <p class="page-header__sub">Toda la venta se cierra en mano. Escríbenos y te ayudamos a elegir, confirmamos stock y quedamos para la entrega.</p>
   </div>
 </section>
 
-<section class="contact contact--page">
-  <div class="container contact__inner">
-    <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
-      Contactar por Instagram
-    </a>
-    <p class="contact__handle">@vapersln</p>
-  </div>
-</section>
-
-<section class="faq" id="faq">
+<section class="section" style="padding-top:8px">
   <div class="container">
-    <div class="section-head">
+    <div class="contact-grid">
+      <article class="contact-card reveal">
+        <div class="contact-card__icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2.3.27 3 .55.8.3 1.4.7 2 1.3.6.6 1 1.2 1.3 2 .28.7.5 1.8.5 3 .1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.06 1.2-.27 2.3-.55 3-.3.8-.7 1.4-1.3 2-.6.6-1.2 1-2 1.3-.7.28-1.8.5-3 .55-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.06-2.3-.27-3-.55-.8-.3-1.4-.7-2-1.3-.6-.6-1-1.2-1.3-2-.28-.7-.5-1.8-.55-3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.06-1.2.27-2.3.55-3 .3-.8.7-1.4 1.3-2 .6-.6 1.2-1 2-1.3.7-.28 1.8-.5 3-.55C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.76.07-1 .04-1.6.2-1.96.34-.5.19-.85.42-1.22.79-.37.37-.6.72-.79 1.22-.14.36-.3.96-.34 1.96C3 9.4 3 9.77 3 12s0 3.52.07 4.76c.04 1 .2 1.6.34 1.96.19.5.42.85.79 1.22.37.37.72.6 1.22.79.36.14.96.3 1.96.34C8.48 21 8.85 21 12 21s3.52 0 4.76-.07c1-.04 1.6-.2 1.96-.34.5-.19.85-.42 1.22-.79.37-.37.6-.72.79-1.22.14-.36.3-.96.34-1.96.07-1.24.07-1.61.07-4.76s0-3.52-.07-4.76c-.04-1-.2-1.6-.34-1.96-.19-.5-.42-.85-.79-1.22-.37-.37-.72-.6-1.22-.79-.36-.14-.96-.3-1.96-.34C15.52 4 15.15 4 12 4zm0 3.6a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8zm0 1.8a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2zm4.6-2a1.03 1.03 0 1 1 0 2.06 1.03 1.03 0 0 1 0-2.06z"/></svg>
+        </div>
+        <h3>Instagram · @vapersln</h3>
+        <p>Es nuestro único canal de contacto y pedidos. Mándanos un mensaje directo con el producto que te interesa (o una captura de su ficha) y te respondemos lo antes posible en horario habitual.</p>
+        <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="btn btn--primary">Abrir Instagram</a>
+      </article>
+      <article class="contact-card reveal">
+        <div class="contact-card__icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Entrega en mano · Zona local</h3>
+        <p>No hacemos envíos: acordamos contigo un punto de encuentro cómodo dentro de la zona y la hora que mejor te venga. Pagas al recibir el producto, después de comprobarlo.</p>
+        <p style="font-size:.8rem;color:var(--text-faint)">Recuerda: podemos pedir identificación antes de la entrega.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">FAQ</p>
       <h2>Preguntas frecuentes</h2>
+      <p>Las dudas que más nos repetís, respondidas. Si la tuya no está aquí, escríbenos.</p>
     </div>
     <div class="accordion" id="accordion">
       <div class="accordion__item">
         <button class="accordion__q">¿Hacéis envíos a domicilio? <span>+</span></button>
-        <div class="accordion__a"><p>No. Toda la venta se realiza en mano, previa coordinación por Instagram.</p></div>
+        <div class="accordion__a"><p>No. Toda la venta se realiza en mano, previa coordinación por Instagram. Es nuestra forma de garantizar que el producto llega bien y que la venta se hace siempre a una persona adulta.</p></div>
       </div>
       <div class="accordion__item">
         <button class="accordion__q">¿Puedo reservar un producto? <span>+</span></button>
-        <div class="accordion__a"><p>Sí, escríbenos por Instagram indicando el producto y te confirmamos disponibilidad y el punto de entrega.</p></div>
+        <div class="accordion__a"><p>Sí. Escríbenos por Instagram indicando el producto y te confirmamos disponibilidad. Te lo guardamos hasta la entrega acordada.</p></div>
       </div>
       <div class="accordion__item">
-        <button class="accordion__q">¿Los precios son definitivos? <span>+</span></button>
-        <div class="accordion__a"><p>Son orientativos. El precio final se confirma en el momento de la consulta según stock disponible.</p></div>
+        <button class="accordion__q">¿Los precios de la web son definitivos? <span>+</span></button>
+        <div class="accordion__a"><p>Son orientativos. El precio final se confirma en el momento de la consulta según el stock disponible. Nunca te cobraremos más de lo acordado por mensaje.</p></div>
       </div>
       <div class="accordion__item">
-        <button class="accordion__q">¿Venden a menores de edad? <span>+</span></button>
+        <button class="accordion__q">¿Cómo se paga? <span>+</span></button>
+        <div class="accordion__a"><p>En el momento de la entrega, una vez hayas comprobado tu producto. No pedimos pagos por adelantado ni señales.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">¿Un producto que quiero está agotado, lo repondréis? <span>+</span></button>
+        <div class="accordion__a"><p>Normalmente sí. Escríbenos y te avisamos en cuanto vuelva a estar disponible. También podemos intentar conseguir productos que no aparezcan en el catálogo.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">¿Los productos son originales? <span>+</span></button>
+        <div class="accordion__a"><p>Sí, trabajamos únicamente con marcas reconocidas y productos originales. La mayoría de fabricantes incluyen un código de verificación en el envase que puedes comprobar en su web oficial.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">¿Vendéis a menores de edad? <span>+</span></button>
         <div class="accordion__a"><p>No, bajo ninguna circunstancia. Nos reservamos el derecho de solicitar identificación antes de la entrega. Consulta nuestras <a href="../condiciones/index.html">condiciones de uso</a>.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="container footer__inner">
-    <img src="../img/logo_1.jpeg" alt="Vapers LN" class="footer__logo-img">
-    <p class="footer__legal">Venta exclusiva a mayores de 18 años. Producto sin envíos, entrega y pago en mano. Vapers LN no se hace responsable del uso indebido de sus productos.</p>
-    <div class="footer__links">
-      <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="footer__ig">@vapersln</a>
-      <a href="../condiciones/index.html">Condiciones de uso</a>
+<section class="cta">
+  <div class="container">
+    <div class="cta__box reveal">
+      <h2>¿Hablamos?</h2>
+      <p>Escríbenos por Instagram y te ayudamos con lo que necesites: dudas, recomendaciones o tu próximo pedido.</p>
+      <a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Contactar por Instagram</a>
+      <p class="cta__handle">@vapersln</p>
     </div>
-    <p class="footer__copy">© <span id="year"></span> Vapers LN. Todos los derechos reservados.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="../index.html" class="logo" aria-label="Vapers LN, inicio">
+          <img src="../img/logo_2.jpeg" alt="" class="logo-img">
+          <span>Vapers<em>LN</em></span>
+        </a>
+        <p>Catálogo local de productos de vapeo. Venta exclusiva a mayores de 18 años, sin envíos: entrega y pago en mano tras confirmar por Instagram.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../catalogo/index.html">Catálogo</a></li>
+          <li><a href="../nosotros/index.html">Nosotros</a></li>
+          <li><a href="../contacto/index.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="../condiciones/index.html">Condiciones de uso</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="https://instagram.com/vapersln" target="_blank" rel="noopener" class="footer__ig">@vapersln</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span data-year></span> Vapers LN. Todos los derechos reservados. Vapers LN no se hace responsable del uso indebido de sus productos.</p>
+      <span class="footer__age">18+ · Venta solo a adultos</span>
+    </div>
   </div>
 </footer>
 
